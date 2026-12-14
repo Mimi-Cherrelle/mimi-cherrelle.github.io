@@ -1,0 +1,1 @@
+Extract all files together. Open index.html in Chrome. Original embedded PDF images and original supplied WebP renderings; complete Prism drawing sheets are not cropped. Academic portfolio, not a published site.
